@@ -1,0 +1,13 @@
+{
+  "name": "guide-rapports",
+  "private": true,
+  "type": "module",
+  "description": "Déposer un tableau, le contrôler, et l'envoyer à la bonne personne.",
+  "scripts": {
+    "serveur": "node outils/serveur.mjs",
+    "verifier": "node outils/verifier.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
